@@ -1,0 +1,10 @@
+{
+  "name": "Painel Taiza Estética & Beleza",
+  "short_name": "Agenda Taiza",
+  "start_url": "/painel/",
+  "scope": "/painel/",
+  "display": "standalone",
+  "background_color": "#FAF6F3",
+  "theme_color": "#FAF6F3",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
